@@ -108,26 +108,26 @@
   }
 }
 
-/* Стили для кастомного селекта - ТОЧНО КАК field__input */
+
 .selectric-wrapper {
   position: relative;
   
   .selectric {
-    border: none; /* Убираем границу, как у field__input */
-    border-radius: 5px; /* Как у field__input */
+    border: none; 
+    border-radius: 5px;
     background: @white;
-    padding: 10px 40px 10px 20px; /* Уменьшил отступы сверху/снизу для поднятия текста */
+    padding: 10px 40px 10px 20px;
     cursor: pointer;
     position: relative;
-    height: 55px; /* Фиксированная высота как у field__input */
+    height: 55px;
     box-sizing: border-box;
     width: 100%;
-    /* Убрал display: block - теперь inline-block по умолчанию */
+
     
     &:after {
       content: '';
       position: absolute;
-      right: 20px; /* Такой же отступ справа как у field__input */
+      right: 20px; 
       top: 50%;
       transform: translateY(-50%) rotate(45deg);
       width: 8px;
@@ -143,17 +143,17 @@
     }
     
     .label {
-      display: flex; /* Используем flex для лучшего контроля */
-      align-items: center; /* Центрируем по вертикали */
+      display: flex;
+      align-items: center;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
       color: @black;
-      font-weight: 400; /* Как у field__input */
-      font-size: 16px; /* Как у field__input */
-      line-height: 1.375; /* Как у field__input */
-      height: 35px; /* 55px - 10px - 10px = 35px */
-      margin: 0; /* Убираем отступы */
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 1.375;
+      height: 35px; 
+      margin: 0;
     }
   }
   
@@ -163,14 +163,14 @@
     left: 0;
     right: 0;
     background: @white;
-    border: none; /* Без границы */
-    border-radius: 0 0 5px 5px; /* Скругление углов снизу */
+    border: none;
+    border-radius: 0 0 5px 5px;
     z-index: 10;
-    overflow-y: visible; /* Убрали скролл - теперь без прокрутки */
+    overflow-y: visible;
     margin-top: 1px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Легкая тень для выпадающего списка */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     
-    /* Убираем все скроллы */
+    
     .selectric-scroll {
       max-height: none;
       overflow: visible;
@@ -183,23 +183,23 @@
     }
     
     ul {
-      overflow: visible; /* Убираем скролл */
+      overflow: visible;
     }
     
     li {
-      padding: 10px 20px; /* Уменьшенные отступы как в основном селекте */
+      padding: 10px 20px;
       cursor: pointer;
       color: @black;
       font-weight: 400;
       font-size: 16px;
-      line-height: 35px; /* Такая же высота строки */
-      height: 55px; /* Каждый пункт такой же высоты */
+      line-height: 35px;
+      height: 55px; 
       box-sizing: border-box;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      display: flex; /* Используем flex */
-      align-items: center; /* Центрируем текст по вертикали */
+      display: flex;
+      align-items: center;
       
       &:hover {
         background: @light_gray;
@@ -215,7 +215,7 @@
       }
       
       &:last-child {
-        border-radius: 0 0 5px 5px; /* Скругляем углы у последнего элемента */
+        border-radius: 0 0 5px 5px;
       }
     }
   }
